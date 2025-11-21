@@ -1,0 +1,32 @@
+{
+    "id": "MB_CB_002",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 2,
+    "bloom_level": "Remember",
+    "question": "Which of the following best describes the primary role of commercial banks in financial intermediation?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Creating money by printing currency notes."
+        },
+        {
+            "label": "B",
+            "text": "Channeling funds from savers to borrowers by accepting deposits and providing loans."
+        },
+        {
+            "label": "C",
+            "text": "Regulating the overall money supply in the economy."
+        },
+        {
+            "label": "D",
+            "text": "Setting interest rates for the entire banking sector."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Commercial banks act as financial intermediaries by accepting deposits from savers and lending those funds to borrowers, thereby facilitating the flow of funds within the economy. They do not print currency (which is the role of the central bank), regulate the money supply, or set interest rates for the entire sector.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Commercial Banking and Financial Intermediation",
+    "question_number": 1
+}

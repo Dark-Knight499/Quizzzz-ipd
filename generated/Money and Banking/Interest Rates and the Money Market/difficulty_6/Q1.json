@@ -1,0 +1,32 @@
+{
+    "id": "MB_IRMM_6_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 6,
+    "bloom_level": "Apply",
+    "question": "If the central bank increases the policy interest rate, how is the equilibrium interest rate in the money market most likely to be affected, assuming all else remains constant?",
+    "options": [
+        {
+            "label": "A",
+            "text": "The equilibrium interest rate will decrease because higher policy rates reduce money demand."
+        },
+        {
+            "label": "B",
+            "text": "The equilibrium interest rate will increase because higher policy rates increase the cost of holding money."
+        },
+        {
+            "label": "C",
+            "text": "The equilibrium interest rate will remain unchanged as the money supply is fixed."
+        },
+        {
+            "label": "D",
+            "text": "The equilibrium interest rate will fluctuate unpredictably due to market speculation."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "An increase in the central bank's policy interest rate raises the opportunity cost of holding money (since holding money yields no interest, but holding interest-bearing assets becomes more attractive). This reduces money demand at previous interest rates, shifting the money demand curve leftward. To restore equilibrium in the money market, the interest rate must rise, increasing the cost of holding money and balancing supply and demand. Therefore, the equilibrium interest rate increases. Option A is incorrect because higher policy rates increase, not reduce, the opportunity cost of holding money, thus reducing money demand but causing the equilibrium rate to rise, not fall. Option C is wrong because even if money supply is fixed, changes in money demand affect equilibrium rates. Option D is incorrect as the effect is predictable based on monetary theory.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 1
+}

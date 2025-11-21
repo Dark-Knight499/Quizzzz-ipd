@@ -1,0 +1,20 @@
+{
+  "student_id": "1",
+  "current_topic": "Money and Banking",
+  "current_subtopic": "Banking Regulation and Financial Stability",
+  "current_difficulty": 9,
+  "seen": {
+    "Money and Banking:Banking Regulation and Financial Stability": [
+      "MB_BRFS_5_1",
+      "MB_BRFS_07_1",
+      "MB_BRFS_9_1",
+      "MB_BRFS_09_1"
+    ]
+  },
+  "consec_wrong": {
+    "Money and Banking:Banking Regulation and Financial Stability": 0
+  },
+  "mastery": {
+    "Money and Banking:Banking Regulation and Financial Stability": 0.8240123368495083
+  }
+}

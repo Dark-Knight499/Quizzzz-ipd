@@ -1,0 +1,33 @@
+{
+    "id": "MB_IRMM_8_1",
+    "type": [
+        "Theoretical",
+        "Scenario-Based"
+    ],
+    "difficulty": 8,
+    "bloom_level": "Evaluate",
+    "question": "Consider a scenario where the central bank unexpectedly raises the policy interest rate. Analyze how this action would affect the equilibrium interest rate in the money market and the demand for money, assuming the price level and real income remain constant. Which of the following best describes the immediate effect on the money market equilibrium?",
+    "options": [
+        {
+            "label": "A",
+            "text": "The equilibrium interest rate rises due to a leftward shift in money supply, causing a decrease in money demand."
+        },
+        {
+            "label": "B",
+            "text": "The equilibrium interest rate rises as the money supply effectively contracts, increasing the opportunity cost of holding money and reducing money demand."
+        },
+        {
+            "label": "C",
+            "text": "The equilibrium interest rate falls because higher policy rates increase money demand, shifting the demand curve rightward."
+        },
+        {
+            "label": "D",
+            "text": "The equilibrium interest rate remains unchanged since the money supply is fixed and only money demand adjusts."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "An increase in the central bank's policy interest rate typically leads to a contraction in the money supply or tighter monetary conditions. This raises the opportunity cost of holding money (since interest-bearing assets become more attractive), causing money demand to decrease. The money supply curve effectively shifts left or becomes more restrictive, leading to a higher equilibrium interest rate in the money market. Option B correctly captures this dynamic. Option A incorrectly states that money demand decreases due to a leftward shift in money supply but misattributes the cause. Option C incorrectly suggests the interest rate falls due to increased money demand, which contradicts the effect of higher policy rates. Option D is incorrect because the money supply is influenced by central bank policy, and equilibrium interest rates adjust accordingly.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 3
+}

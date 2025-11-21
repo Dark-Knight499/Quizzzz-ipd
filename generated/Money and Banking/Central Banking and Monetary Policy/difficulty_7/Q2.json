@@ -1,0 +1,32 @@
+{
+    "id": "MB_CBMP_07_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 7,
+    "bloom_level": "Analyze",
+    "question": "How does a central bank's decision to increase the reserve requirement ratio typically affect commercial banks' lending behavior and the broader money supply?",
+    "options": [
+        {
+            "label": "A",
+            "text": "It encourages banks to lend more, increasing the money supply."
+        },
+        {
+            "label": "B",
+            "text": "It forces banks to hold more reserves, reducing their capacity to lend and contracting the money supply."
+        },
+        {
+            "label": "C",
+            "text": "It has no effect on banks' lending since reserves are unrelated to lending capacity."
+        },
+        {
+            "label": "D",
+            "text": "It leads banks to decrease reserves and increase lending to maintain profitability."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "An increase in the reserve requirement ratio mandates that commercial banks hold a larger fraction of their deposits as reserves, thereby reducing the funds available for lending. This contraction in lending capacity leads to a decrease in the money multiplier effect, ultimately contracting the overall money supply in the economy.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Central Banking and Monetary Policy",
+    "question_number": 2
+}

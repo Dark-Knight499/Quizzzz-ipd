@@ -1,0 +1,32 @@
+{
+    "id": "MB_MSA_2_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 2,
+    "bloom_level": "Remember",
+    "question": "Which of the following best describes the difference between M1 and M2 monetary aggregates?",
+    "options": [
+        {
+            "label": "A",
+            "text": "M1 includes all physical currency, while M2 includes only digital money."
+        },
+        {
+            "label": "B",
+            "text": "M1 consists of currency and demand deposits, whereas M2 includes M1 plus savings deposits and small time deposits."
+        },
+        {
+            "label": "C",
+            "text": "M1 is a broader measure of money supply than M2."
+        },
+        {
+            "label": "D",
+            "text": "M1 includes government bonds, while M2 excludes them."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "M1 is the narrowest monetary aggregate, including physical currency and demand deposits (checking accounts). M2 is a broader measure that includes all of M1 plus savings deposits, small time deposits, and retail money market mutual funds. This distinction helps in understanding liquidity levels in the economy.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Money Supply and Monetary Aggregates",
+    "question_number": 1
+}

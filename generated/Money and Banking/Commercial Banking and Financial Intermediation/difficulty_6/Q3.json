@@ -1,0 +1,32 @@
+{
+    "id": "MB_CB_006_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 6,
+    "bloom_level": "Apply",
+    "question": "How does the process of financial intermediation by commercial banks reduce information asymmetry between savers and borrowers?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By directly matching individual savers with borrowers without assessing credit risk."
+        },
+        {
+            "label": "B",
+            "text": "By pooling funds and conducting credit analysis to evaluate borrower risk, thus mitigating adverse selection and moral hazard."
+        },
+        {
+            "label": "C",
+            "text": "By charging high interest rates to all borrowers regardless of their creditworthiness."
+        },
+        {
+            "label": "D",
+            "text": "By limiting the amount of loans to only government-approved projects."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Commercial banks act as financial intermediaries by pooling deposits from many savers and performing thorough credit assessments on borrowers. This process reduces information asymmetry by screening and monitoring borrowers, which mitigates problems like adverse selection (where risky borrowers are more likely to seek loans) and moral hazard (where borrowers might engage in riskier behavior after receiving a loan). Options A, C, and D do not accurately describe how banks reduce information asymmetry; A ignores credit risk assessment, C is an indiscriminate pricing strategy that does not address information gaps, and D is an unrealistic restriction not inherent to commercial banking intermediation.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Commercial Banking and Financial Intermediation",
+    "question_number": 3
+}

@@ -1,0 +1,36 @@
+session_id,timestamp,topic,subtopic,difficulty,question_id,correct,mastery,streak
+20251121_072024,2025-11-21T07:20:33.133119,Money and Banking,Banking Regulation and Financial Stability,5,MB_BRFS_5_1,True,0,0
+20251121_072024,2025-11-21T07:20:37.635441,Money and Banking,Banking Regulation and Financial Stability,7,MB_BRFS_07_1,False,8,0
+20251121_072024,2025-11-21T07:20:40.062866,Money and Banking,Banking Regulation and Financial Stability,7,MB_BRFS_07_1,False,2,-1
+20251121_072024,2025-11-21T07:20:41.703381,Money and Banking,Banking Regulation and Financial Stability,7,MB_BRFS_07_1,False,0,-2
+20251121_072024,2025-11-21T07:20:46.467860,Money and Banking,Banking Regulation and Financial Stability,5,MB_BRFS_5_1,True,0,0
+20251121_072024,2025-11-21T07:20:46.747186,Money and Banking,Banking Regulation and Financial Stability,7,MB_BRFS_07_1,True,8,0
+20251121_072024,2025-11-21T07:20:47.023458,Money and Banking,Banking Regulation and Financial Stability,9,MB_BRFS_9_1,True,16,0
+20251121_072024,2025-11-21T07:20:47.254546,Money and Banking,Banking Regulation and Financial Stability,9,MB_BRFS_09_1,True,24,1
+20251121_072024,2025-11-21T07:20:47.510612,Money and Banking,Central Banking and Monetary Policy,3,MB_CBMP_003,True,,0
+20251121_072024,2025-11-21T07:20:47.748295,Money and Banking,Central Banking and Monetary Policy,3,MB_CBMP_3_1,True,8,1
+20251121_072024,2025-11-21T07:20:47.984368,Money and Banking,Central Banking and Monetary Policy,5,MB_CBMP_5_1,True,16,0
+20251121_072024,2025-11-21T07:20:48.232153,Money and Banking,Central Banking and Monetary Policy,5,MB_CBMP_005_1,False,24,1
+20251121_072024,2025-11-21T07:20:48.484079,Money and Banking,Central Banking and Monetary Policy,5,MB_CBMP_005_1,True,18,0
+20251121_072024,2025-11-21T07:20:48.688783,Money and Banking,Central Banking and Monetary Policy,7,MB_CBMP_07_1,True,26,0
+20251121_072024,2025-11-21T07:20:48.870673,Money and Banking,Commercial Banking and Financial Intermediation,2,MB_CB_002,True,,0
+20251121_072024,2025-11-21T07:20:49.036915,Money and Banking,Commercial Banking and Financial Intermediation,4,MB_CB_004_1,False,8,0
+20251121_072024,2025-11-21T07:20:49.217996,Money and Banking,Commercial Banking and Financial Intermediation,4,MB_CB_004,True,2,-1
+20251121_072024,2025-11-21T07:20:49.405058,Money and Banking,Commercial Banking and Financial Intermediation,6,MB_CB_006_1,True,10,0
+20251121_072024,2025-11-21T07:20:49.571217,Money and Banking,Functions and Types of Money,1,MB_FTM_1,True,,0
+20251121_072024,2025-11-21T07:20:49.739276,Money and Banking,Functions and Types of Money,3,MB_FTM_3_1,True,8,0
+20251121_072024,2025-11-21T07:20:49.893885,Money and Banking,Functions and Types of Money,5,MB_FTM_5_1,True,16,0
+20251121_072024,2025-11-21T07:20:50.061642,Money and Banking,Interest Rates and the Money Market,4,M1_Q104,True,,0
+20251121_072024,2025-11-21T07:20:50.232916,Money and Banking,Interest Rates and the Money Market,4,MB_IRMM_4_1,False,8,1
+20251121_072024,2025-11-21T07:20:50.389312,Money and Banking,Interest Rates and the Money Market,4,MB_IRMM_4_1,True,2,0
+20251121_072024,2025-11-21T07:20:50.550309,Money and Banking,Interest Rates and the Money Market,6,MB_IRMM_6_1,True,10,0
+20251121_072024,2025-11-21T07:20:50.719714,Money and Banking,Interest Rates and the Money Market,8,MB_IRMM_8_1,False,18,0
+20251121_072024,2025-11-21T07:20:50.895651,Money and Banking,Interest Rates and the Money Market,8,MB_IRMM_8_1,True,12,-1
+20251121_072024,2025-11-21T07:20:51.092151,Money and Banking,Money Supply and Monetary Aggregates,2,MB_MSA_2_1,True,,0
+20251121_072024,2025-11-21T07:20:51.283151,Money and Banking,Money Supply and Monetary Aggregates,4,MB_MSA_4_1,False,8,0
+20251121_072024,2025-11-21T07:20:51.475871,Money and Banking,Money Supply and Monetary Aggregates,4,MB_MSA_4_1,True,2,-1
+20251121_072024,2025-11-21T07:20:51.650795,Money and Banking,Money Supply and Monetary Aggregates,6,MB_MSA_6_1,True,10,0
+20251121_072024,2025-11-21T07:20:51.857688,Money and Banking,The Functions of Money,2,MB_FM2024_001,False,,0
+20251121_072024,2025-11-21T07:20:52.096717,Money and Banking,The Functions of Money,2,MB_FM2024_001,True,0,-1
+20251121_072024,2025-11-21T07:20:52.328844,Money and Banking,The Functions of Money,4,MB_FM104,True,8,0
+20251121_072024,2025-11-21T07:20:52.562844,Money and Banking,The Functions of Money,4,MB104_Q22,True,16,1

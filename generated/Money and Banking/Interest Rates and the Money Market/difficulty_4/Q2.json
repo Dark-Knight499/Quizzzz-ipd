@@ -1,0 +1,32 @@
+{
+    "id": "M1_Q104",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 4,
+    "bloom_level": "Understand",
+    "question": "How does an increase in the central bank's policy interest rate typically affect the short-term money market rates and liquidity?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Short-term money market rates decrease and liquidity increases."
+        },
+        {
+            "label": "B",
+            "text": "Short-term money market rates increase and liquidity decreases."
+        },
+        {
+            "label": "C",
+            "text": "Short-term money market rates remain unchanged but liquidity decreases."
+        },
+        {
+            "label": "D",
+            "text": "Short-term money market rates increase but liquidity increases as well."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "When the central bank raises its policy interest rate, borrowing costs for banks increase, leading to higher short-term money market rates. This typically reduces liquidity as borrowing becomes more expensive and less attractive, causing a contraction in money supply in the short-term market.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 2
+}

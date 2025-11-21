@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_5_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 5,
+    "bloom_level": "Apply",
+    "question": "Which of the following scenarios best illustrates the function of money as a 'store of value' rather than as a 'medium of exchange'?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Using cash to buy groceries at a supermarket."
+        },
+        {
+            "label": "B",
+            "text": "Keeping currency notes in a safe to preserve purchasing power over time."
+        },
+        {
+            "label": "C",
+            "text": "Exchanging money for services at a local barber shop."
+        },
+        {
+            "label": "D",
+            "text": "Using money to compare prices of different products before purchase."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "The function of money as a 'store of value' means it can be saved and retrieved in the future without losing its value. Option B illustrates this by keeping currency notes to preserve purchasing power over time. Options A and C demonstrate money as a medium of exchange, while option D relates to money as a unit of account.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 2
+}

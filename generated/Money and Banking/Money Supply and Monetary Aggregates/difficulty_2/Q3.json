@@ -1,0 +1,32 @@
+{
+    "id": "MB_MSA_2_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 2,
+    "bloom_level": "Remember",
+    "question": "Which of the following best describes the component M1 in the money supply?",
+    "options": [
+        {
+            "label": "A",
+            "text": "All physical currency plus all types of bank deposits including long-term savings."
+        },
+        {
+            "label": "B",
+            "text": "Physical currency in circulation plus demand deposits and other checkable deposits."
+        },
+        {
+            "label": "C",
+            "text": "Only physical currency held by the public excluding bank deposits."
+        },
+        {
+            "label": "D",
+            "text": "All types of deposits including fixed deposits and certificates of deposit."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "M1 is the narrowest measure of money supply and includes physical currency in circulation plus demand deposits and other checkable deposits that can be readily used for transactions. It excludes long-term savings and fixed deposits, which are part of broader aggregates like M2 or M3.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Money Supply and Monetary Aggregates",
+    "question_number": 3
+}

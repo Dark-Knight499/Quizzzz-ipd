@@ -1,0 +1,32 @@
+{
+    "id": "MB_BRFS_5_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 5,
+    "bloom_level": "Apply",
+    "question": "Which of the following best explains how macroprudential regulation contributes to financial stability in the banking sector?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By focusing solely on the soundness of individual banks to prevent their failure."
+        },
+        {
+            "label": "B",
+            "text": "By implementing policies that address systemic risks and interconnections among financial institutions."
+        },
+        {
+            "label": "C",
+            "text": "By deregulating capital requirements to encourage more lending and economic growth."
+        },
+        {
+            "label": "D",
+            "text": "By allowing banks to self-regulate their risk exposures without external oversight."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Macroprudential regulation aims to enhance financial stability by addressing systemic risks that arise from the interconnectedness and common exposures of financial institutions, rather than focusing only on individual bank soundness. This approach helps prevent widespread disruptions in the banking sector. Options A, C, and D either focus narrowly on individual banks, promote deregulation, or rely on self-regulation, which do not adequately mitigate systemic risks.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Banking Regulation and Financial Stability",
+    "question_number": 2
+}

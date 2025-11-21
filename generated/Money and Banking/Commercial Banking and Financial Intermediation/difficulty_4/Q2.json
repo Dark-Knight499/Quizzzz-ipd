@@ -1,0 +1,32 @@
+{
+    "id": "MB_CB_004",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 4,
+    "bloom_level": "Understand",
+    "question": "Which of the following best explains the role of commercial banks in financial intermediation?",
+    "options": [
+        {
+            "label": "A",
+            "text": "They create money by issuing currency notes directly to the public."
+        },
+        {
+            "label": "B",
+            "text": "They channel funds from savers to borrowers, reducing information and transaction costs."
+        },
+        {
+            "label": "C",
+            "text": "They primarily invest in government securities without engaging with individual customers."
+        },
+        {
+            "label": "D",
+            "text": "They act as regulatory bodies overseeing the entire financial system."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Commercial banks perform financial intermediation by mobilizing deposits from savers and lending to borrowers, thereby efficiently allocating resources and reducing information asymmetry and transaction costs. They do not issue currency notes (that's the central bank's role), nor do they solely invest in government securities or act as regulators.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Commercial Banking and Financial Intermediation",
+    "question_number": 2
+}

@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 1,
+    "bloom_level": "Remember",
+    "question": "Which of the following is a primary function of money?",
+    "options": [
+        {
+            "label": "A",
+            "text": "To serve as a medium of exchange"
+        },
+        {
+            "label": "B",
+            "text": "To provide physical security"
+        },
+        {
+            "label": "C",
+            "text": "To increase production capacity"
+        },
+        {
+            "label": "D",
+            "text": "To regulate government policies"
+        }
+    ],
+    "correct_answer": "A",
+    "explanation": "One of the primary functions of money is to act as a medium of exchange, facilitating transactions by eliminating the inefficiencies of barter. The other options describe roles not directly related to money's fundamental functions.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 1
+}

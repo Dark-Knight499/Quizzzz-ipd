@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_5_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 5,
+    "bloom_level": "Apply",
+    "question": "Which of the following scenarios best illustrates the function of money as a 'store of value' rather than as a 'medium of exchange'?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Using cash to buy groceries at a supermarket."
+        },
+        {
+            "label": "B",
+            "text": "Keeping money in a savings account to use for future expenses."
+        },
+        {
+            "label": "C",
+            "text": "Exchanging currency when traveling to a foreign country."
+        },
+        {
+            "label": "D",
+            "text": "Bartering goods directly without using money."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "The 'store of value' function of money means it can be saved and retrieved in the future without losing value. Keeping money in a savings account exemplifies this, as the money retains purchasing power over time. Using cash to buy groceries (A) and exchanging currency (C) illustrate money as a medium of exchange. Bartering (D) does not involve money at all.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 3
+}

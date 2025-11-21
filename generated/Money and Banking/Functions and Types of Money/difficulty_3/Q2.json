@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_3_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 3,
+    "bloom_level": "Understand",
+    "question": "Which of the following best explains why money is considered a 'store of value'?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Because it can be used to measure the value of goods and services."
+        },
+        {
+            "label": "B",
+            "text": "Because it can be saved and retrieved in the future without losing its purchasing power significantly."
+        },
+        {
+            "label": "C",
+            "text": "Because it is accepted as a medium of exchange in all transactions."
+        },
+        {
+            "label": "D",
+            "text": "Because it is issued and regulated by the central bank."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Money as a 'store of value' means it can be saved and used later without a significant loss in purchasing power. This function allows individuals to transfer purchasing power from the present to the future. Option A describes the 'unit of account' function, C describes the 'medium of exchange' function, and D relates to the issuer of money, not its function.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 2
+}

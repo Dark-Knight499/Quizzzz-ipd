@@ -1,0 +1,32 @@
+{
+    "id": "MB_BRFS_09_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 9,
+    "bloom_level": "Create",
+    "question": "In the context of banking regulation aimed at financial stability, which of the following best explains why countercyclical capital buffers are critical during economic expansions?",
+    "options": [
+        {
+            "label": "A",
+            "text": "They allow banks to increase lending aggressively during downturns to stimulate the economy."
+        },
+        {
+            "label": "B",
+            "text": "They require banks to hold additional capital during booms to absorb potential losses during subsequent downturns."
+        },
+        {
+            "label": "C",
+            "text": "They mandate banks to reduce capital holdings during expansions to maximize shareholder returns."
+        },
+        {
+            "label": "D",
+            "text": "They enable regulators to directly control interest rates to prevent inflation."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Countercyclical capital buffers are regulatory tools that require banks to accumulate extra capital during periods of economic growth (booms). This additional capital acts as a financial cushion to absorb losses during economic downturns, thereby enhancing the resilience of banks and promoting overall financial stability. Option B correctly captures this mechanism. Option A is incorrect because buffers are not designed to encourage aggressive lending during downturns; rather, they aim to restrain excessive lending during booms. Option C is wrong as buffers increase capital requirements during expansions, not reduce them. Option D is unrelated to capital buffers and pertains to monetary policy, not banking regulation.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Banking Regulation and Financial Stability",
+    "question_number": 1
+}

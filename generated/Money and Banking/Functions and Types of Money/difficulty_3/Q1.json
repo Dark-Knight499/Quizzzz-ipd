@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_3_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 3,
+    "bloom_level": "Understand",
+    "question": "Which of the following best explains why money serves as a 'store of value' in an economy?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Because it can be used to directly purchase goods and services at any time."
+        },
+        {
+            "label": "B",
+            "text": "Because it maintains its purchasing power over time, allowing individuals to save wealth."
+        },
+        {
+            "label": "C",
+            "text": "Because it is universally accepted as a medium of exchange."
+        },
+        {
+            "label": "D",
+            "text": "Because it is issued and regulated by the central bank."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Money's function as a store of value means it can preserve purchasing power over time, enabling individuals to save and defer consumption. While money is also a medium of exchange and widely accepted, these functions do not explain the 'store of value' role. The fact that money is issued by a central bank relates to its legitimacy but not directly to its ability to store value.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 1
+}

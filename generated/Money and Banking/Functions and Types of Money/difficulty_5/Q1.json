@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_5_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 5,
+    "bloom_level": "Apply",
+    "question": "Which of the following scenarios best illustrates the 'store of value' function of money rather than its 'medium of exchange' function?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Using cash to buy groceries at a supermarket."
+        },
+        {
+            "label": "B",
+            "text": "Keeping money in a savings account to preserve purchasing power over time."
+        },
+        {
+            "label": "C",
+            "text": "Exchanging currency when traveling to a foreign country."
+        },
+        {
+            "label": "D",
+            "text": "Using money to compare prices of different products before purchase."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "The 'store of value' function of money refers to its ability to retain value over time, allowing individuals to save purchasing power for future use. Option B exemplifies this by keeping money in a savings account to preserve value. Options A and C illustrate the 'medium of exchange' function, where money facilitates transactions. Option D relates to the 'unit of account' function, where money provides a common measure for valuing goods.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 1
+}

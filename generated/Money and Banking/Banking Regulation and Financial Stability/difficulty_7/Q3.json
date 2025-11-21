@@ -1,0 +1,32 @@
+{
+    "id": "MB_BRFS_07_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 7,
+    "bloom_level": "Analyze",
+    "question": "How does the implementation of countercyclical capital buffers contribute to financial stability within the banking sector during economic fluctuations?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By requiring banks to hold more capital during economic downturns to absorb losses."
+        },
+        {
+            "label": "B",
+            "text": "By mandating banks to reduce lending during economic booms to prevent overheating."
+        },
+        {
+            "label": "C",
+            "text": "By increasing capital requirements during economic expansions to build resilience against future downturns."
+        },
+        {
+            "label": "D",
+            "text": "By allowing banks to lower capital reserves during recessions to maintain liquidity."
+        }
+    ],
+    "correct_answer": "C",
+    "explanation": "Countercyclical capital buffers require banks to accumulate additional capital during periods of economic growth (booms). This build-up of capital enhances banks' resilience, enabling them to absorb losses and continue lending during downturns, thereby promoting financial stability. Option A is incorrect because buffers are increased in expansions, not downturns. Option B misrepresents the mechanism; buffers do not mandate lending reductions but capital accumulation. Option D is incorrect as lowering capital reserves during recessions would undermine stability.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Banking Regulation and Financial Stability",
+    "question_number": 3
+}

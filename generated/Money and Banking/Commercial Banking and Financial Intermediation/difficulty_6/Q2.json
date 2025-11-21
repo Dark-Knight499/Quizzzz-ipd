@@ -1,0 +1,32 @@
+{
+    "id": "MB_CB_006_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 6,
+    "bloom_level": "Apply",
+    "question": "Which of the following best explains how commercial banks act as financial intermediaries to reduce information asymmetry between savers and borrowers?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By pooling funds from many savers and lending to a single borrower without assessing credit risk."
+        },
+        {
+            "label": "B",
+            "text": "By evaluating borrowers' creditworthiness and monitoring loan performance to mitigate adverse selection and moral hazard."
+        },
+        {
+            "label": "C",
+            "text": "By directly investing depositors' funds into stock markets to maximize returns."
+        },
+        {
+            "label": "D",
+            "text": "By charging uniform interest rates regardless of borrower risk profiles to simplify lending."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Commercial banks reduce information asymmetry by carefully assessing borrowers' creditworthiness before lending (addressing adverse selection) and by monitoring borrowers after the loan is granted (addressing moral hazard). This intermediation function helps allocate funds efficiently and reduces risks for savers. Options A, C, and D either ignore risk assessment or misrepresent the bank's role, making them incorrect.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Commercial Banking and Financial Intermediation",
+    "question_number": 2
+}

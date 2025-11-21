@@ -1,0 +1,32 @@
+{
+    "id": "MB_IRMM_4_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 4,
+    "bloom_level": "Understand",
+    "question": "How does an increase in the central bank's policy interest rate typically affect the short-term money market rates?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Short-term money market rates decrease because banks have more liquidity."
+        },
+        {
+            "label": "B",
+            "text": "Short-term money market rates increase as borrowing costs rise for banks."
+        },
+        {
+            "label": "C",
+            "text": "Short-term money market rates remain unchanged since they are set by market demand only."
+        },
+        {
+            "label": "D",
+            "text": "Short-term money market rates become more volatile but do not show a clear directional change."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "When the central bank raises its policy interest rate, it becomes more expensive for commercial banks to borrow reserves. This increase in borrowing cost is passed on to the short-term money market rates, causing them to rise. Therefore, short-term money market rates typically increase following a policy rate hike.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 3
+}

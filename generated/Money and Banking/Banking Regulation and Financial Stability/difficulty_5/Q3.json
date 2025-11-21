@@ -1,0 +1,32 @@
+{
+    "id": "MB_BRFS_5_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 5,
+    "bloom_level": "Apply",
+    "question": "Which of the following best explains how capital adequacy requirements contribute to financial stability in the banking sector?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By limiting the amount of loans banks can issue, thus reducing credit availability."
+        },
+        {
+            "label": "B",
+            "text": "By ensuring banks hold sufficient capital to absorb losses, reducing the risk of insolvency."
+        },
+        {
+            "label": "C",
+            "text": "By mandating banks to maintain high liquidity ratios to meet short-term obligations."
+        },
+        {
+            "label": "D",
+            "text": "By requiring banks to invest primarily in government securities to minimize risk."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "Capital adequacy requirements ensure that banks maintain a minimum level of capital relative to their risk-weighted assets. This capital acts as a buffer to absorb potential losses, thereby reducing the likelihood of insolvency and contributing to overall financial stability. While liquidity requirements and investment restrictions also play roles, capital adequacy specifically addresses loss absorption capacity.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Banking Regulation and Financial Stability",
+    "question_number": 3
+}

@@ -1,0 +1,32 @@
+{
+    "id": "MB_MSA_6_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 6,
+    "bloom_level": "Apply",
+    "question": "Which of the following best explains why M2 is considered a broader measure of money supply than M1?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Because M2 includes all physical currency and demand deposits only."
+        },
+        {
+            "label": "B",
+            "text": "Because M2 includes M1 plus savings deposits, small time deposits, and retail money market mutual funds."
+        },
+        {
+            "label": "C",
+            "text": "Because M2 excludes all types of deposits and focuses solely on currency in circulation."
+        },
+        {
+            "label": "D",
+            "text": "Because M2 only counts large time deposits and institutional money market funds."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "M1 is a narrow measure of money supply including physical currency and demand deposits. M2 is broader because it includes all components of M1 plus near-money assets such as savings deposits, small time deposits, and retail money market mutual funds, which are less liquid but still readily convertible to cash. Options A and C incorrectly describe M1 and M2 components, while D mischaracterizes M2 by focusing on large time deposits and institutional funds, which are part of M3 or broader aggregates, not M2.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Money Supply and Monetary Aggregates",
+    "question_number": 2
+}

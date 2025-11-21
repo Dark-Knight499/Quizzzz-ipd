@@ -1,0 +1,32 @@
+{
+    "id": "MB_CBMP_003",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 3,
+    "bloom_level": "Understand",
+    "question": "Which of the following best explains how a central bank uses open market operations to influence short-term interest rates?",
+    "options": [
+        {
+            "label": "A",
+            "text": "By buying government securities, the central bank increases the money supply, which tends to lower short-term interest rates."
+        },
+        {
+            "label": "B",
+            "text": "By selling government securities, the central bank increases the money supply, which tends to raise short-term interest rates."
+        },
+        {
+            "label": "C",
+            "text": "By buying government securities, the central bank decreases the money supply, which tends to raise short-term interest rates."
+        },
+        {
+            "label": "D",
+            "text": "By selling government securities, the central bank decreases the money supply, which tends to lower short-term interest rates."
+        }
+    ],
+    "correct_answer": "A",
+    "explanation": "Open market operations involve the central bank buying or selling government securities to regulate the money supply. When the central bank buys securities, it injects liquidity into the banking system, increasing the money supply and typically lowering short-term interest rates. Conversely, selling securities withdraws liquidity, reducing the money supply and raising interest rates. Therefore, option A correctly describes the mechanism.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Central Banking and Monetary Policy",
+    "question_number": 2
+}

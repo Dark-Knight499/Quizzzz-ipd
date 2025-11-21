@@ -1,0 +1,32 @@
+{
+    "id": "MB_FTM_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 1,
+    "bloom_level": "Remember",
+    "question": "Which of the following is NOT a primary function of money?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Medium of exchange"
+        },
+        {
+            "label": "B",
+            "text": "Store of value"
+        },
+        {
+            "label": "C",
+            "text": "Unit of account"
+        },
+        {
+            "label": "D",
+            "text": "Source of government revenue"
+        }
+    ],
+    "correct_answer": "D",
+    "explanation": "The primary functions of money are medium of exchange, store of value, and unit of account. Money facilitates transactions, preserves purchasing power over time, and provides a common measure for valuing goods and services. 'Source of government revenue' is not a function of money but rather a role of taxation and fiscal policy.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Functions and Types of Money",
+    "question_number": 3
+}

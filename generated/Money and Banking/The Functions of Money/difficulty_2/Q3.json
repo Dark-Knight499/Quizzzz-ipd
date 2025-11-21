@@ -1,0 +1,32 @@
+{
+    "id": "MB_FM2024_001",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 2,
+    "bloom_level": "Remember",
+    "question": "Which of the following is the MOST important function of money that distinguishes it from other assets?",
+    "options": [
+        {
+            "label": "A",
+            "text": "Store of value"
+        },
+        {
+            "label": "B",
+            "text": "Unit of account"
+        },
+        {
+            "label": "C",
+            "text": "Medium of exchange"
+        },
+        {
+            "label": "D",
+            "text": "Standard of deferred payment"
+        }
+    ],
+    "correct_answer": "C",
+    "explanation": "The primary function of money is to act as a medium of exchange, facilitating transactions and reducing the need for barter. While money also serves as a store of value, unit of account, and standard of deferred payment, its role as a medium of exchange is what most fundamentally sets it apart.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "The Functions of Money",
+    "question_number": 3
+}

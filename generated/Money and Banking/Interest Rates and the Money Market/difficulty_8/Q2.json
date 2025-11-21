@@ -1,0 +1,33 @@
+{
+    "id": "MB_IRMM_8_1",
+    "type": [
+        "Theoretical",
+        "Scenario-Based"
+    ],
+    "difficulty": 8,
+    "bloom_level": "Evaluate",
+    "question": "Consider a central bank that decides to increase the policy interest rate to combat rising inflation. Analyze how this decision is likely to affect the short-term money market rates and the liquidity in the banking system, assuming all else remains constant.",
+    "options": [
+        {
+            "label": "A",
+            "text": "Short-term money market rates will decrease due to increased liquidity as banks borrow more to meet reserve requirements."
+        },
+        {
+            "label": "B",
+            "text": "Short-term money market rates will increase because higher policy rates raise the cost of borrowing, reducing liquidity in the banking system."
+        },
+        {
+            "label": "C",
+            "text": "Short-term money market rates will remain unchanged since the policy rate only affects long-term interest rates."
+        },
+        {
+            "label": "D",
+            "text": "Liquidity in the banking system will increase as banks sell more government securities to the central bank, lowering short-term rates."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "When a central bank raises the policy interest rate, it increases the cost of borrowing for banks in the short-term money market. This leads to higher short-term interest rates as banks pass on the increased cost. Additionally, higher rates tend to reduce liquidity because borrowing becomes more expensive, causing banks to hold onto reserves rather than lend. Options A and D incorrectly suggest increased liquidity and lower rates, while option C wrongly states that policy rates do not affect short-term rates.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 2
+}

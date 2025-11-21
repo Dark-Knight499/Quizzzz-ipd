@@ -1,0 +1,33 @@
+{
+    "id": "MB_IRMM_8_1",
+    "type": [
+        "Theoretical",
+        "Scenario-Based"
+    ],
+    "difficulty": 8,
+    "bloom_level": "Evaluate",
+    "question": "Consider a central bank that decides to increase the policy interest rate significantly. Analyze how this action is likely to affect the equilibrium interest rate in the money market and explain the underlying mechanism.",
+    "options": [
+        {
+            "label": "A",
+            "text": "The equilibrium interest rate will decrease because higher policy rates increase money supply, reducing the cost of borrowing."
+        },
+        {
+            "label": "B",
+            "text": "The equilibrium interest rate will increase as higher policy rates reduce money supply, increasing the cost of borrowing."
+        },
+        {
+            "label": "C",
+            "text": "The equilibrium interest rate remains unchanged because the money market is unaffected by policy interest rate changes."
+        },
+        {
+            "label": "D",
+            "text": "The equilibrium interest rate will initially increase but then decrease as the central bank injects liquidity to stabilize the market."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "When a central bank raises the policy interest rate, it typically tightens monetary policy by reducing the money supply or making borrowing more expensive. This contraction in money supply shifts the money supply curve leftward, leading to a higher equilibrium interest rate in the money market. The increased cost of borrowing discourages demand for money, but the reduced supply dominates, causing interest rates to rise. Option B correctly captures this mechanism, while the other options misunderstand the relationship between policy rates, money supply, and equilibrium interest rates.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 1
+}

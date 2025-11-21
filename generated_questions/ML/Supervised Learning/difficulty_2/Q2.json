@@ -1,0 +1,32 @@
+{
+    "id": "ML_SL_2_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 2,
+    "bloom_level": "Remember",
+    "question": "In supervised learning, what is the primary purpose of the training dataset?",
+    "options": [
+        {
+            "label": "A",
+            "text": "To evaluate the model's performance on unseen data."
+        },
+        {
+            "label": "B",
+            "text": "To provide labeled examples for the model to learn patterns."
+        },
+        {
+            "label": "C",
+            "text": "To randomly generate new data points for testing."
+        },
+        {
+            "label": "D",
+            "text": "To store the final predictions made by the model."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "In supervised learning, the training dataset consists of input-output pairs (labeled data) that the model uses to learn the relationship between features and target labels. This learning enables the model to make predictions on new, unseen data. Option A describes the test dataset's role, option C is incorrect as data is not randomly generated for testing, and option D confuses data storage with prediction output.",
+    "topic_name": "ML",
+    "subtopic_name": "Supervised Learning",
+    "question_number": 2
+}

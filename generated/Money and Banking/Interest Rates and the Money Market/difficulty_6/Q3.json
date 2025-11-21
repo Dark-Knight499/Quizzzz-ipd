@@ -1,0 +1,32 @@
+{
+    "id": "MB_IRMM_6_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 6,
+    "bloom_level": "Apply",
+    "question": "If the central bank unexpectedly raises the policy interest rate, how is the short-term money market interest rate most likely to respond, and why?",
+    "options": [
+        {
+            "label": "A",
+            "text": "It will decrease because higher policy rates reduce banks' borrowing costs."
+        },
+        {
+            "label": "B",
+            "text": "It will increase as banks pass on the higher cost of funds to the money market."
+        },
+        {
+            "label": "C",
+            "text": "It will remain unchanged because money market rates are determined solely by market demand and supply."
+        },
+        {
+            "label": "D",
+            "text": "It will fluctuate unpredictably since policy rates do not influence short-term rates."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "When the central bank raises the policy interest rate, it increases the cost at which banks can borrow reserves. Banks then pass on this higher cost to the short-term money market, causing money market interest rates to rise. This linkage ensures monetary policy influences liquidity and credit conditions. Options A, C, and D are incorrect because they either misunderstand the transmission mechanism or ignore the central bank's influence on short-term rates.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Interest Rates and the Money Market",
+    "question_number": 3
+}

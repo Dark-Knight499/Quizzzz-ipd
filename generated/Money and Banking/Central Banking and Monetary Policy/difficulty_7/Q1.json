@@ -1,0 +1,32 @@
+{
+    "id": "MB_CBMP_07_1",
+    "type": [
+        "Theoretical"
+    ],
+    "difficulty": 7,
+    "bloom_level": "Analyze",
+    "question": "How does a central bank's decision to increase the reserve requirement ratio primarily affect commercial banks and the broader economy?",
+    "options": [
+        {
+            "label": "A",
+            "text": "It increases the amount of funds banks can lend, stimulating economic growth."
+        },
+        {
+            "label": "B",
+            "text": "It reduces the liquidity of commercial banks, leading to a contraction in credit availability."
+        },
+        {
+            "label": "C",
+            "text": "It directly lowers interest rates by increasing the money supply."
+        },
+        {
+            "label": "D",
+            "text": "It encourages banks to increase their risk-taking to maintain profitability."
+        }
+    ],
+    "correct_answer": "B",
+    "explanation": "An increase in the reserve requirement ratio means commercial banks must hold a larger fraction of their deposits as reserves, reducing the funds available for lending. This contraction in credit availability can slow economic activity. Option A is incorrect because increasing reserve requirements restricts lending, not increases it. Option C is wrong as reserve requirements do not directly lower interest rates or increase money supply; rather, they constrain it. Option D is not a primary or direct effect of reserve requirement changes.",
+    "topic_name": "Money and Banking",
+    "subtopic_name": "Central Banking and Monetary Policy",
+    "question_number": 1
+}
